@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar Conta — Moeda Verde</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          moedaverde
+          <span>Mesa Cheia</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Como funciona</a>
+        <a href="beneficios.html">Benefícios</a>
+        <a href="minha-conta.html">Minha conta</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="entrar.html" class="btn btn-outline">Entrar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container grid-2" style="align-items: start;">
+    <!-- Coluna Esquerda -->
+    <div>
+      <span class="tag">Faça parte</span>
+      <h1 class="hero-title">Uma conta. Muitas formas de mudar.</h1>
+      <p class="hero-subtitle">
+        Cadastre-se gratuitamente, encontre pontos próximos e transforme reciclagem em alimento na mesa de quem precisa.
+      </p>
+
+      <div class="card" style="background-color: #eef5f0; border-color: #cde0d4;">
+        <strong style="color: var(--green-dark); font-size: 1.15rem;">🪙 +50 pontos de boas-vindas</strong>
+        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.25rem;">
+          Creditados automaticamente ao concluir seu cadastro.
+        </p>
+      </div>
+    </div>
+
+    <!-- Coluna Direita: Formulário -->
+    <div class="card">
+      <h2 style="margin-bottom: 0.25rem;">Conte um pouco sobre você</h2>
+      <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Leva menos de 3 minutos.</p>
+
+      <form action="minha-conta.html">
+        <div class="form-grid">
+          <div class="form-group full">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="Seu nome e sobrenome" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="voce@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" placeholder="000.000.000-00" required>
+          </div>
+
+          <div class="form-group">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" placeholder="(81) 90000-0000">
+          </div>
+
+          <div class="form-group">
+            <label for="nascimento">Data de nascimento</label>
+            <input type="date" id="nascimento">
+          </div>
+
+          <div class="form-group">
+            <label for="cidade">Cidade</label>
+            <input type="text" id="cidade" placeholder="Recife">
+          </div>
+
+          <div class="form-group">
+            <label for="estado">Estado</label>
+            <select id="estado">
+              <option value="">Selecione</option>
+              <option value="PE">Pernambuco (PE)</option>
+              <option value="PB">Paraíba (PB)</option>
+              <option value="AL">Alagoas (AL)</option>
+              <option value="BA">Bahia (BA)</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="senha">Crie uma senha</label>
+            <input type="password" id="senha" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+          </div>
+        </div>
+
+        <label class="checkbox-row">
+          <input type="checkbox" required>
+          <span>Concordo com os Termos de Uso e com a Política de Privacidade do projeto Moeda Verde - Mesa Cheia.</span>
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-block">Criar minha conta →</button>
+
+        <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">
+          Já tem uma conta? <a href="entrar.html" style="color: var(--green-dark); font-weight: 600;">Entrar</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>2026 Moeda Verde - Mesa Cheia. Todos os direitos reservados.</span>
+      <span>Termos de Uso · Privacidade</span>
+    </div>
+  </footer>
+
+</body>
+</html>
