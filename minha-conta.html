@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Conta — Moeda Verde</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-icon">🌱</div>
+        <div class="brand-text">
+          moedaverde
+          <span>Mesa Cheia</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Como funciona</a>
+        <a href="beneficios.html">Benefícios</a>
+        <a href="minha-conta.html" class="active">Minha conta</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html" class="btn btn-outline">Sair</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div style="margin-bottom: 2rem;">
+      <h1 style="font-size: 1.85rem; color: var(--green-dark);">Olá, Mariana 👋</h1>
+      <p style="color: var(--text-muted);">O que vamos transformar hoje?</p>
+    </div>
+
+    <!-- Saldo + Campanha -->
+    <div class="grid-2" style="align-items: stretch; margin-bottom: 2.5rem;">
+      <div class="card-dark">
+        <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #cbd8d1;">Seu Saldo</span>
+        <div class="balance-value">1.280 <span style="font-size: 1.25rem; font-weight: 500;">pontos</span></div>
+        <p style="font-size: 0.9rem; color: #cbd8d1;">Você está a <strong>220 pontos</strong> do nível Floresta.</p>
+        <div class="progress-bar">
+          <div class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; background-color: #eef5f0;">
+        <div>
+          <span class="tag">Campanha do mês</span>
+          <h2 style="font-size: 1.35rem; color: var(--green-dark); margin-bottom: 0.5rem;">
+            Doe pontos para colocar alimento em novas mesas.
+          </h2>
+        </div>
+        <div>
+          <a href="beneficios.html" class="btn btn-primary">Conhecer campanha →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Acesso Rápido -->
+    <h2 style="font-size: 1.2rem; margin-bottom: 1rem;">Acesso rápido</h2>
+    <div class="grid-3" style="margin-bottom: 2.5rem;">
+      <a href="beneficios.html" class="action-tile">
+        <div>
+          <strong>Trocar pontos</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Produtos e benefícios</p>
+        </div>
+        <span>→</span>
+      </a>
+
+      <a href="#pontos-coleta" class="action-tile">
+        <div>
+          <strong>Pontos de coleta</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Mapa de Recife</p>
+        </div>
+        <span>→</span>
+      </a>
+
+      <a href="beneficios.html" class="action-tile">
+        <div>
+          <strong>Doar meus pontos</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Apoie uma causa social</p>
+        </div>
+        <span>→</span>
+      </a>
+    </div>
+
+    <!-- Pontos perto de você -->
+    <section id="pontos-coleta" class="card">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+        <div>
+          <span class="tag" style="margin-bottom: 0.25rem;">Perto de você</span>
+          <h2 style="font-size: 1.25rem;">Pontos de coleta em Recife, PE</h2>
+        </div>
+        <span style="font-size: 0.85rem; color: var(--text-muted);">4 pontos disponíveis</span>
+      </div>
+
+      <div class="list-item">
+        <div>
+          <strong>EcoPonto Casa Amarela</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Av. Norte Miguel Arraes, 2.260 — Casa Amarela</p>
+        </div>
+        <span class="tag">1,1 km</span>
+      </div>
+
+      <div class="list-item">
+        <div>
+          <strong>Mercado Parceiro Boa Viagem</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Av. Conselheiro Aguiar, 1.472 — Boa Viagem</p>
+        </div>
+        <span class="tag">3,8 km</span>
+      </div>
+
+      <div class="list-item">
+        <div>
+          <strong>Estação Sustentável Santo Amaro</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Rua do Pombal, 410 — Santo Amaro</p>
+        </div>
+        <span class="tag">4,5 km</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <span>2026 Moeda Verde - Mesa Cheia. Todos os direitos reservados.</span>
+      <span>Recife, Pernambuco</span>
+    </div>
+  </footer>
+
+</body>
+</html>
